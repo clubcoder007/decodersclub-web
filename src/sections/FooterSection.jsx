@@ -7,16 +7,16 @@ const FooterSection = () => {
 
   return (
     <section className="footer-section">
-      <img
+      {/* <img
         src="/images/footer-dip.png"
         alt=""
         className="w-full object-cover -translate-y-1"
-      />
+      /> */}
 
       <div className="2xl:h-[110dvh] relative md:pt-[20vh] pt-[10vh]">
         <div className="overflow-hidden z-10">
-          <h1 className="general-title text-center text-milk py-5">
-            #CHUGRESPONSIBLY
+          <h1 className="general-title text-center text-white py-5">
+            #IAMDECODER
           </h1>
         </div>
 
@@ -85,7 +85,7 @@ const FooterSection = () => {
 
         <div className="copyright-box">
           {/* The final row with copyright and legal links. */}
-          <p>Copyright © 2025 Spylt - All Rights Reserved</p>
+          <p className="text-white">Copyright © 2025 Decodersclub - All Rights Reserved</p>
           <div className="flex items-center gap-7">
             <p>Privacy Policy</p>
             <p>Terms of Sеrvice</p>

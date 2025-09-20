@@ -78,21 +78,22 @@ const HeroSection = () => {
             />
           </>
         ) : (
-          // <video
-          //   src="/videos/dhero-bg.mp4"
-          //   autoPlay
-          //   muted
-          //   playsInline
-          //   className="absolute inset-0 w-full h-full object-cover"
-          // />
-          <img
-              src="/images/hero-main.png"
-              className="absolute bottom-0 left-1/2 -translate-x-1/2 object-auto opacity-0.4"
-            />
+          <video
+            src="/videos/hero-guy.mp4"
+            autoPlay
+            muted
+            playsInline
+            loop
+            className="absolute inset-0 w-full h-full object-cover"
+          />
+          // <img
+          //     src="/images/hero-main-bg.jpg"
+          //     className="absolute bottom-0 left-1/2 -translate-x-1/2 object-auto opacity-0.4"
+          //   />
         )}
         <div className="hero-content opacity-0">
           <div className="overflow-hidden">
-            <h1 className="hero-title">Unlocking Ideas</h1>
+            <h1 className="hero-title">Decoding Ideas</h1>
           </div>
           <div
             style={{
@@ -105,7 +106,7 @@ const HeroSection = () => {
             </div>
           </div>
 
-          <h2 className="text-black">
+          <h2 className="text-white">
            A community where coders decode challenges, build projects, and grow together.
           </h2>
 

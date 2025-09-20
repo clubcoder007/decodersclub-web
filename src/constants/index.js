@@ -32,11 +32,10 @@ const flavorlists = [
 ];
 
 const nutrientLists = [
-  { label: "Potassium", amount: "245mg" },
-  { label: "Calcium", amount: "500mg" },
-  { label: "Vitamin A", amount: "176mcg" },
-  { label: "Vitamin D", amount: "5mcg" },
-  { label: "Iron", amount: "1mg" },
+  { label: "Builder's Community", amount: "100+" },
+  { label: "Avg. Rating", amount: "4.5/5" },
+  { label: "Project Developed", amount: "250+" },
+  { label: "Mentors", amount: "50+" },
 ];
 
 const cards = [

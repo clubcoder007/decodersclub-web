@@ -192,7 +192,7 @@ body::-webkit-scrollbar {
     }
 
     .nutrition-title {
-      @apply 2xl:max-w-4xl xl:max-w-2xl md:py-0 py-3 md:pb-5 pb-0 lg:pb-0 md:text-center text-[#513022];
+      @apply 2xl:max-w-4xl xl:max-w-2xl md:py-0 py-3 md:pb-5 pb-0 lg:pb-0 md:text-center text-black;
     }
 
     .nutrition-text-scroll {
@@ -294,8 +294,8 @@ body::-webkit-scrollbar {
 }
 
 .nutrition-section {
-  background-color: #faeade00;
-  background-image: radial-gradient(circle, #f3ece2, #dcccb0);
+  background-color: #2E94FF;
+  /* background-image: radial-gradient(circle, #f3ece2, #dcccb0); */
 }
 
 .spin-circle {

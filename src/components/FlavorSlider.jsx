@@ -72,7 +72,7 @@ const FlavorSlider = () => {
             className={`relative z-30 lg:w-[50vw] w-96 lg:h-[70vh] md:w-[90vw] md:h-[50vh] h-80 flex-none ${flavor.rotation}`}
           >
             <img
-              src={`/images/${flavor.color}-bg.svg`}
+              src={`/images/black-bg.svg`}
               alt=""
               className="absolute bottom-0"
             />
